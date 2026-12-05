@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vane Ibazeta Studio · Muy pronto</title>
+<meta name="description" content="Vane Ibazeta Studio: comunicación asertiva, marca personal, coaching y locución. Algo se está preparando. Comunica · Conecta · Trasciende.">
+<meta name="theme-color" content="#102a20">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vanessaibazeta.com/">
+<meta property="og:title" content="Vane Ibazeta Studio · Muy pronto">
+<meta property="og:description" content="Algo se está preparando. Comunica · Conecta · Trasciende.">
+<meta property="og:image" content="https://vanessaibazeta.com/img/logo-claro.png">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#173b2d;--fondo:#102a20;--oro:#c9962e;--oro-claro:#e9c66a;--crema:#f7f1e3;
+  --oro-grad:linear-gradient(120deg,#a4761c 0%,#e9c66a 45%,#c9962e 70%,#f1d488 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  padding:48px 16px 40px;font-family:Montserrat,system-ui,sans-serif;color:var(--crema);overflow-x:hidden;
+  background:radial-gradient(ellipse 55% 45% at 50% 42%,rgba(233,198,106,.13),transparent 70%),
+             radial-gradient(ellipse 80% 60% at 50% 110%,rgba(42,92,71,.7),transparent 70%),var(--fondo)}
+/* foco de escenario */
+body::before{content:"";position:fixed;left:50%;top:-20vh;width:120vmin;height:120vh;transform:translateX(-50%);
+  background:conic-gradient(from 180deg at 50% 0%,transparent 160deg,rgba(247,241,227,.06) 175deg,rgba(247,241,227,.09) 180deg,rgba(247,241,227,.06) 185deg,transparent 200deg);
+  pointer-events:none;animation:foco 7s ease-in-out infinite alternate}
+@keyframes foco{from{opacity:.5}to{opacity:1}}
+/* polvo dorado */
+.polvo{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.polvo i{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:var(--oro-claro);opacity:0;animation:sube linear infinite}
+@keyframes sube{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-105vh);opacity:0}}
+
+main{position:relative;max-width:640px;width:100%}
+.logo{width:min(400px,86%);margin:0 auto;opacity:0;animation:aparece 1.6s .2s ease forwards}
+.tag{display:inline-block;margin-top:46px;background:var(--oro-grad);color:#14261e;font-weight:600;font-size:.72rem;letter-spacing:.34em;padding:9px 18px 9px 22px;opacity:0;animation:aparece 1s 1s ease forwards}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(2.3rem,7vw,3.9rem);line-height:1.05;margin:22px 0 0;letter-spacing:.01em}
+h1 span{display:block;opacity:0;animation:aparece 1.2s ease forwards}
+h1 span:nth-child(1){animation-delay:1.4s}
+h1 span:nth-child(2){animation-delay:1.9s;font-style:italic;color:var(--oro-claro)}
+/* ondas de voz */
+.voz{display:flex;justify-content:center;align-items:center;gap:5px;height:44px;margin:28px auto 26px;opacity:0;animation:aparece 1s 2.4s ease forwards}
+.voz b{width:3px;border-radius:3px;background:var(--oro-grad);height:6px;animation:onda 1.4s ease-in-out infinite}
+@keyframes onda{0%,100%{height:5px}50%{height:var(--h,30px)}}
+p.texto{font-size:1.02rem;line-height:1.75;color:rgba(247,241,227,.78);max-width:470px;margin:0 auto;opacity:0;animation:aparece 1s 2.7s ease forwards}
+.carga{width:220px;height:2px;background:rgba(247,241,227,.15);margin:30px auto 0;overflow:hidden;border-radius:2px;opacity:0;animation:aparece 1s 3s ease forwards}
+.carga::after{content:"";display:block;height:100%;width:30%;background:var(--oro-grad);animation:carga 2.8s ease-in-out infinite}
+@keyframes carga{0%{transform:translateX(-100%)}100%{transform:translateX(340%)}}
+/* lema que se revela palabra por palabra */
+.lema{font-family:'Great Vibes',cursive;font-size:clamp(2rem,6vw,2.8rem);margin:30px 0 8px;min-height:1.3em;line-height:1.3}
+.lema span,.lema em{background:var(--oro-grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .08em}
+.lema span{opacity:0;display:inline-block;animation:aparece 1.2s ease forwards}
+.lema span:nth-child(1){animation-delay:3.3s}.lema span:nth-child(2){animation-delay:3.9s}.lema span:nth-child(3){animation-delay:4.5s}
+.lema em{font-style:normal;margin:0 .2em;display:inline-block;opacity:0;animation:aparece 1s ease forwards}
+.lema em:nth-of-type(1){animation-delay:3.6s}.lema em:nth-of-type(2){animation-delay:4.2s}
+.final{opacity:0;animation:aparece 1s 5s ease forwards}
+.final small{display:block;font-size:.9rem;color:rgba(247,241,227,.7);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--oro-claro);color:var(--oro-claro);padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;transition:.25s}
+.btn:hover{background:var(--oro-grad);color:#14261e;border-color:transparent}
+.btn svg{width:18px;height:18px}
+.redes{display:flex;justify-content:center;gap:12px;margin-top:22px}
+.redes a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(247,241,227,.08);color:var(--crema);transition:.25s}
+.redes a:hover{background:var(--oro-grad);color:#14261e}
+.redes a[href="#"]{display:none} /* sin enlace todavía: no se muestra */
+.redes svg{width:19px;height:19px}
+footer{position:relative;margin-top:48px;font-size:.74rem;letter-spacing:.12em;color:rgba(247,241,227,.4)}
+@keyframes aparece{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important}.logo,.tag,h1 span,.voz,p.texto,.carga,.lema span,.lema em,.final{opacity:1}.polvo{display:none}}
+</style>
+<!-- Google Analytics (kraftor.com - GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J3P5W90GJN"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J3P5W90GJN');</script>
+</head>
+<body>
+<div class="polvo" aria-hidden="true"></div>
+<main>
+  <img class="logo" src="/img/logo-claro.png" alt="Vane Ibazeta Studio">
+  <div><span class="tag">MUY PRONTO</span></div>
+  <h1><span>Algo se está</span><span>preparando…</span></h1>
+  <div class="voz" aria-hidden="true"></div>
+  <p class="texto">Estamos afinando cada detalle de un nuevo espacio para que tu voz se escuche, tu mensaje llegue y tu marca deje huella.</p>
+  <div class="carga" aria-hidden="true"></div>
+  <div class="lema"><span>Comunica</span><em>·</em><span>Conecta</span><em>·</em><span>Trasciende</span></div>
+  <div class="final">
+    <small>¿No puedes esperar? Conversemos:</small>
+    <a class="btn" href="https://wa.me/51977491356?text=Hola%20Vanessa%2C%20vi%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.6a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg>
+      Escríbeme
+    </a>
+    <!-- Redes: poner el enlace en href y aparecen solas -->
+    <div class="redes">
+      <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.4 2.4 1.9 4 4 4.3v3.4a7.6 7.6 0 0 1-4-1.3v6.3A5.7 5.7 0 1 1 10.3 10v3.5a2.3 2.3 0 1 0 2.3 2.3V3z"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer>© 2026 VANE IBAZETA STUDIO</footer>
+<script>
+// ondas de voz
+const voz = document.querySelector('.voz');
+for (let i = 0; i < 25; i++) {
+  const b = document.createElement('b'), c = 1 - Math.abs(i - 12) / 13;
+  b.style.setProperty('--h', (8 + c * 34 * (0.6 + Math.random() * 0.4)).toFixed(0) + 'px');
+  b.style.animationDelay = (Math.random() * 1.4).toFixed(2) + 's';
+  voz.appendChild(b);
+}
+// polvo dorado
+const polvo = document.querySelector('.polvo');
+for (let i = 0; i < 28; i++) {
+  const p = document.createElement('i');
+  p.style.left = (Math.random() * 100) + '%';
+  p.style.animationDuration = (9 + Math.random() * 12) + 's';
+  p.style.animationDelay = (-Math.random() * 20) + 's';
+  const s = 1 + Math.random() * 2.5; p.style.width = p.style.height = s + 'px';
+  polvo.appendChild(p);
+}
+</script>
+</body>
+</html>
